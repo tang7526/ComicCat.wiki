@@ -14,4 +14,5 @@ Welcome to the ComicCat wiki!
 
 6. 欲支援的漫畫網站：http://www.8comic.com/
 
+7. 使用貓咪圖案來作為程式的ICON
 
